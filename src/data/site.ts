@@ -36,7 +36,7 @@ export interface CaseStudy {
 
 export const SITE_INFO = {
   companyName: "Happygd Technology PLT",
-  shortName: "Happygd",
+  shortName: "HAPPYGD",
   positioning: "Your Technology Solutions Partner",
   tagline: "Building, Integrating and Supporting Business Technology.",
   heroSupportingText:

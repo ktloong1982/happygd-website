@@ -36,7 +36,7 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <p className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3.5 py-1 text-xs font-semibold tracking-[0.1em] text-brand uppercase">
                 <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
-                {SITE_INFO.companyName}
+                {SITE_INFO.shortName}
               </p>
 
               <h1 className="mt-5 text-4xl font-bold tracking-tight text-ink sm:text-5xl lg:leading-[1.12]">
@@ -190,7 +190,7 @@ export default function HomePage() {
             <div className="lg:col-span-5">
               <SectionHeading
                 headingId="why-happygd-heading"
-                eyebrow="Why Choose Happygd"
+                eyebrow="Why Choose HAPPYGD"
                 title="A Practical Partner Focused on Long-Term Value"
                 description="We combine direct technical accountability with flexible capacity to support businesses across Malaysia and Singapore."
               />

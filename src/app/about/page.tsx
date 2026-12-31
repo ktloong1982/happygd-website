@@ -142,7 +142,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Our Approach"
-            title="Why Businesses Partner With Happygd"
+            title="Why Businesses Partner With HAPPYGD"
             description="Every engagement is built around clarity, practicality, and dependable follow-through."
           />
 

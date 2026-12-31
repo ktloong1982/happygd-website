@@ -28,7 +28,7 @@ export default function ContactPage() {
               Contact Us
             </p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              Discuss Your Project With Happygd Technology PLT
+              Discuss Your Project With HAPPYGD
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-muted">
               Share your project goals, system integration requirements, or ongoing support needs. We serve businesses across {SITE_INFO.markets.join(" and ")}.
