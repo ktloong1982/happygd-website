@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: `${SITE_INFO.companyName} | ${SITE_INFO.positioning}`,
   description:
-    "Happygd Technology PLT helps businesses in Malaysia and Singapore build, integrate, and maintain reliable software systems—from .NET backend development and API integration to business automation and QA outsourcing.",
+    "HAPPYGD (Happygd Technology PLT) helps businesses in Malaysia and Singapore build, integrate, and maintain reliable software systems—from Node.js and .NET backend development to API integration, business automation, and QA outsourcing.",
   openGraph: {
     title: `${SITE_INFO.companyName} | ${SITE_INFO.positioning}`,
     description: SITE_INFO.heroSupportingText,
@@ -159,10 +159,10 @@ export default function HomePage() {
                 Connected Architecture
               </p>
               <h3 className="mt-2 text-2xl font-bold tracking-tight text-ink">
-                From Core .NET Backends to Automated Business Workflows
+                From Node.js &amp; .NET Backends to Automated Business Workflows
               </h3>
               <p className="mt-3 text-base leading-relaxed text-ink-muted">
-                We help businesses connect existing software, payment gateways, and modern AI services into cohesive, maintainable systems—supported by structured QA testing and ongoing maintenance.
+                We help businesses build with Node.js and .NET, maintain existing PHP systems, and connect payment gateways and modern AI services into cohesive, maintainable operations.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
@@ -248,7 +248,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
             {CASE_STUDIES.map((study) => (
               <CaseStudyCard key={study.id} study={study} compact />
             ))}
@@ -312,7 +312,7 @@ export default function HomePage() {
                 Ready to Discuss Your Technology Needs?
               </h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-muted">
-                Whether you need custom .NET backend work, API integration, ongoing maintenance, or QA support, reach out directly at{" "}
+                Whether you need Node.js or .NET backend development, PHP system maintenance, API integration, or QA support, reach out directly at{" "}
                 <a
                   href={`mailto:${SITE_INFO.email}`}
                   className="font-semibold text-ink underline decoration-brand underline-offset-4 hover:text-brand"

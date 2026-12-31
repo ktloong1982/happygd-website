@@ -7,7 +7,7 @@ import { ENGAGEMENT_MODELS, SERVICES, SITE_INFO } from "@/data/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore Happygd Technology PLT services: .NET Backend Development, API & System Integration, Software Maintenance & Technical Support, Business Process Automation, AI Integration, and QA Outsourcing.",
+    "Explore HAPPYGD services: Node.js & .NET Backend Development, PHP legacy system support, API & System Integration, Software Maintenance & Technical Support, Business Process Automation, AI Integration, and QA Outsourcing.",
   openGraph: {
     title: `Services | ${SITE_INFO.companyName}`,
     description:
@@ -34,7 +34,7 @@ export default function ServicesPage() {
                 Technology Solutions Tailored to Business Operations
               </h1>
               <p className="mt-4 text-lg leading-relaxed text-ink-muted">
-                From custom .NET backend development and API integration to ongoing software maintenance, business automation, AI integration, and QA outsourcing.
+                From Node.js and .NET backend development and PHP legacy system support to API integration, software maintenance, business automation, AI integration, and QA outsourcing.
               </p>
 
               {/* Quick Jump Links */}

@@ -66,7 +66,7 @@ export default function AboutPage() {
                   This structure allows our clients to communicate directly with experienced technical leads while gaining access to specialized engineering and QA resources whenever project scope demands it.
                 </p>
                 <p>
-                  Rather than imposing heavy layers of account management, we focus on clear technical communication, practical architecture decisions, and steady execution—whether we are developing a .NET backend, integrating third-party APIs, automating business workflows, or supporting production software.
+                  Rather than imposing heavy layers of account management, we focus on clear technical communication, practical architecture decisions, and steady execution—whether we are building Node.js or .NET backends, maintaining existing PHP systems, integrating APIs, or supporting production software.
                 </p>
               </div>
             </div>

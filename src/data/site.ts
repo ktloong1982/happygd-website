@@ -26,6 +26,7 @@ export interface CaseStudy {
   id: string;
   sector: string;
   market: string;
+  technology: string;
   title: string;
   challenge: string;
   solution: string;
@@ -60,18 +61,18 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const SERVICES: ServiceItem[] = [
   {
-    id: "dotnet-backend-development",
-    title: ".NET Backend Development",
+    id: "backend-development",
+    title: "Backend Development (Node.js & .NET)",
     summary:
-      "Reliable, maintainable server-side software engineered for core business operations and long-term system stability.",
+      "Reliable, maintainable server-side software built with Node.js and .NET, alongside ongoing support and enhancement for existing PHP systems.",
     capabilities: [
-      "Custom backend development",
-      "Existing system enhancement",
+      "Custom backend development (Node.js & .NET)",
+      "Existing & legacy system enhancement (including PHP)",
       "Database development",
       "Backend troubleshooting",
     ],
     idealFor:
-      "Businesses running or expanding .NET applications that require structured engineering and dependable backend performance.",
+      "Businesses building new Node.js or .NET backend services, or maintaining and modernizing existing PHP and .NET applications.",
   },
   {
     id: "api-system-integration",
@@ -201,53 +202,63 @@ export const ENGAGEMENT_MODELS: EngagementModel[] = [
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    id: "payment-order-integration",
+    id: "payment-gateway-dotnet7",
     sector: "Retail & Distribution",
     market: "Malaysia",
-    title: "Payment Gateway & Order System Synchronization",
+    technology: ".NET 7",
+    title: "Payment Gateway Integration",
     challenge:
-      "Disconnected ordering and payment platforms required manual reconciliation across finance and operations teams, creating delays and data entry errors.",
+      "Businesses needed a dependable backend integration to process online payments and keep transaction statuses aligned with internal order records.",
     solution:
-      "Built a custom .NET integration service with REST APIs and webhook handlers to synchronize order statuses, payment confirmations, and settlement records automatically.",
+      "Implemented payment gateway integration on .NET 7 to handle payment requests, status callbacks, and order record updates.",
     outcome:
-      "Eliminated manual order reconciliation and established reliable, real-time data consistency between customer-facing channels and internal accounting workflows.",
-    servicesUsed: [".NET Backend Development", "API & System Integration"],
+      "Established a consistent payment processing flow between customer transactions and internal business records.",
+    servicesUsed: ["Backend Development (Node.js & .NET)", "API & System Integration"],
     engagementModel: "System Integration",
   },
   {
-    id: "campaign-crm-system",
+    id: "campaign-crm-php",
     sector: "Marketing & Sales Operations",
     market: "Malaysia",
+    technology: "PHP",
     title: "Campaign & CRM System",
     challenge:
-      "Customer inquiries, campaign leads, and follow-up statuses were tracked across separate spreadsheets and tools, making it difficult for teams to maintain a unified customer view.",
+      "Campaign inquiries and customer follow-ups needed a structured system to organize leads and track customer interactions in one place.",
     solution:
-      "Developed a centralized .NET backend and API-integrated campaign and CRM workflow that captures leads, automates follow-up routing, and keeps customer interaction records synchronized.",
+      "Built and maintained a PHP-based campaign and CRM application to manage lead records, campaign tracking, and customer follow-up workflows.",
     outcome:
-      "Unified campaign tracking and customer relationship management into a single reliable workflow, reducing manual lead handoffs and improving visibility across teams.",
-    servicesUsed: [
-      ".NET Backend Development",
-      "API & System Integration",
-      "Business Process Automation",
-    ],
+      "Provided teams with a centralized system for managing campaign leads and customer relationship records.",
+    servicesUsed: ["Backend Development (Node.js & .NET)", "Business Process Automation"],
     engagementModel: "Project-Based Development",
   },
   {
-    id: "mlm-system-ewallet",
+    id: "mlm-system-php",
     sector: "Enterprise Operations",
     market: "Malaysia",
-    title: "MLM System & E-Wallet Platform",
+    technology: "PHP",
+    title: "MLM System",
     challenge:
-      "Managing multi-tier commission calculations, member hierarchies, and internal e-wallet transactions required strict data accuracy, auditability, and reliable backend performance.",
+      "Multi-level member structures and commission tracking required structured backend logic and reliable data handling across member tiers.",
     solution:
-      "Engineered and stabilized .NET backend services and database workflows for commission processing and e-wallet ledger tracking, backed by structured API and functional QA testing.",
+      "Supported and enhanced a PHP-based MLM system covering member hierarchy management, commission calculations, and operational reporting.",
     outcome:
-      "Delivered accurate transaction and commission processing with dependable backend stability and consistent release verification.",
-    servicesUsed: [
-      ".NET Backend Development",
-      "API & System Integration",
-      "QA Outsourcing",
-    ],
-    engagementModel: "Project-Based Development & QA Outsourcing",
+      "Maintained dependable day-to-day operation of member and commission workflows.",
+    servicesUsed: ["Backend Development (Node.js & .NET)", "Software Maintenance & Technical Support"],
+    engagementModel: "Project-Based Development & Maintenance",
+  },
+  {
+    id: "ewallet-nodejs",
+    sector: "Enterprise Operations",
+    market: "Malaysia",
+    technology: "Node.js",
+    title: "E-Wallet System",
+    challenge:
+      "Digital wallet operations required a responsive backend service to record user balances, wallet transactions, and account activity.",
+    solution:
+      "Developed backend services in Node.js to handle e-wallet balance updates, transaction records, and API endpoints for connected applications.",
+    outcome:
+      "Delivered a structured Node.js backend supporting e-wallet transactions and account tracking.",
+    servicesUsed: ["Backend Development (Node.js & .NET)", "API & System Integration"],
+    engagementModel: "Project-Based Development",
   },
 ];

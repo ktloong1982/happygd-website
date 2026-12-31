@@ -5,7 +5,7 @@ import { ENGAGEMENT_MODELS, SITE_INFO } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Happygd Technology PLT at info@happygd-tech.com to discuss .NET development, API integration, software maintenance, business automation, AI integration, or QA outsourcing.",
+    "Contact HAPPYGD (Happygd Technology PLT) at info@happygd-tech.com to discuss Node.js & .NET development, PHP system support, API integration, software maintenance, business automation, AI integration, or QA outsourcing.",
   openGraph: {
     title: `Contact Us | ${SITE_INFO.companyName}`,
     description:

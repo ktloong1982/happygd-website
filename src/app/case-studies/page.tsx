@@ -6,7 +6,7 @@ import { CASE_STUDIES, SITE_INFO } from "@/data/site";
 export const metadata: Metadata = {
   title: "Case Studies",
   description:
-    "Explore representative, anonymized technology engagements by Happygd Technology PLT across .NET backend development, API integration, AI workflow automation, and QA outsourcing in Malaysia and Singapore.",
+    "Explore representative, anonymized technology engagements by HAPPYGD across .NET 7, PHP, and Node.js in Malaysia.",
   openGraph: {
     title: `Case Studies | ${SITE_INFO.companyName}`,
     description:
@@ -32,10 +32,10 @@ export default function CaseStudiesPage() {
               How We Solve Practical Business Technology Challenges
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-muted">
-              Below are representative engagement scenarios illustrating how we apply .NET development, API integration, business automation, AI integration, and QA outsourcing for clients in {SITE_INFO.markets.join(" and ")}.
+              Below are representative project summaries across .NET 7, PHP, and Node.js illustrating how HAPPYGD supports payment integration, campaign &amp; CRM workflows, MLM systems, and e-wallet platforms in Malaysia.
             </p>
             <p className="mt-3 text-xs text-ink-muted">
-              Note: Client identities are kept confidential; these summaries focus on technical scope and operational outcomes.
+              Note: Client identities are kept confidential; summaries reflect verified project technologies without unverified metrics.
             </p>
           </div>
         </div>

@@ -7,7 +7,7 @@ export function ContactForm() {
   const [name, setName] = useState("");
   const [company, setCompany] = useState("");
   const [selectedServices, setSelectedServices] = useState<string[]>([
-    SERVICES[0]?.title ?? ".NET Backend Development",
+    SERVICES[0]?.title ?? "Backend Development (Node.js & .NET)",
   ]);
   const [engagement, setEngagement] = useState(
     ENGAGEMENT_MODELS[0]?.title ?? "Project-Based Development"

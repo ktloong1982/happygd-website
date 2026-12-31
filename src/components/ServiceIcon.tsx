@@ -5,6 +5,7 @@ interface ServiceIconProps {
 
 export function ServiceIcon({ serviceId, className = "h-5 w-5" }: ServiceIconProps) {
   switch (serviceId) {
+    case "backend-development":
     case "dotnet-backend-development":
       return (
         <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">

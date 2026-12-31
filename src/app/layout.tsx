@@ -24,10 +24,11 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_INFO.companyName}`,
   },
   description:
-    "Happygd Technology PLT is a Malaysia-based technology solutions provider serving businesses in Malaysia and Singapore with .NET development, API integration, software maintenance, business automation, AI integration, and QA outsourcing.",
+    "HAPPYGD (Happygd Technology PLT) is a Malaysia-based technology solutions provider serving businesses in Malaysia and Singapore with Node.js & .NET backend development, PHP legacy system support, API integration, software maintenance, business automation, AI integration, and QA outsourcing.",
   keywords: [
     "Software Development Malaysia",
     "API Integration Malaysia",
+    "Node.js Development",
     ".NET Development",
     "Software Maintenance",
     "Business Automation",

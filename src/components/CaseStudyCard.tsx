@@ -14,9 +14,14 @@ export function CaseStudyCard({ study, compact = false }: CaseStudyCardProps) {
           <span className="inline-flex items-center rounded-full bg-brand-soft px-3 py-1 text-[11px] font-semibold text-brand">
             {study.sector}
           </span>
-          <span className="text-xs font-medium text-ink-muted">
-            {study.market}
-          </span>
+          <div className="flex items-center gap-2">
+            <span className="rounded-md border border-border bg-surface px-2 py-0.5 font-mono text-[11px] font-semibold text-ink">
+              {study.technology}
+            </span>
+            <span className="text-xs font-medium text-ink-muted">
+              {study.market}
+            </span>
+          </div>
         </div>
 
         <h3 className="mt-4 text-lg font-semibold text-ink">
