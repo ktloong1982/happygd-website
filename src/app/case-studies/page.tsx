@@ -4,13 +4,13 @@ import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { CASE_STUDIES, SITE_INFO } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Case Studies",
+  title: "Selected Project Experience",
   description:
-    "Explore representative, anonymized technology engagements by HAPPYGD across .NET 7, PHP, and Node.js in Malaysia.",
+    "Explore selected project experience by HAPPYGD across .NET 7, PHP, and Node.js in Malaysia.",
   openGraph: {
-    title: `Case Studies | ${SITE_INFO.companyName}`,
+    title: `Selected Project Experience | ${SITE_INFO.companyName}`,
     description:
-      "Representative technology solutions and operational outcomes delivered for businesses in Malaysia and Singapore.",
+      "Selected project experience and technical scope delivered for businesses in Malaysia.",
     url: "/case-studies",
   },
   alternates: {
@@ -26,13 +26,13 @@ export default function CaseStudiesPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.14em] text-brand uppercase">
-              Case Studies
+              Selected Project Experience
             </p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
               How We Solve Practical Business Technology Challenges
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-muted">
-              Below are representative project summaries across .NET 7, PHP, and Node.js illustrating how HAPPYGD supports payment integration, campaign &amp; CRM workflows, MLM systems, and e-wallet platforms in Malaysia.
+              Below are selected project summaries across .NET 7, PHP, and Node.js illustrating how HAPPYGD supports payment integration, campaign &amp; CRM workflows, and MLM &amp; e-wallet platforms in Malaysia.
             </p>
             <p className="mt-3 text-xs text-ink-muted">
               Note: Client identities are kept confidential; summaries reflect verified project technologies without unverified metrics.

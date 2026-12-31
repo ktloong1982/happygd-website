@@ -44,7 +44,6 @@ export const SITE_INFO = {
     "Helping businesses build, integrate and maintain reliable technology solutions.",
   email: "info@happygd-tech.com",
   websiteUrl: "https://happygd-tech.com",
-  officeAddress: "8trium, M1-05-01, Sri Damansara, KL",
   experience: "More than 5 years",
   markets: ["Malaysia", "Singapore"],
   businessModel:
@@ -55,7 +54,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Case Studies", href: "/case-studies" },
+  { label: "Project Experience", href: "/case-studies" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -206,7 +205,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     sector: "Retail & Distribution",
     market: "Malaysia",
     technology: ".NET 7",
-    title: "Payment Gateway Integration",
+    title: "Payment Gateway",
     challenge:
       "Businesses needed a dependable backend integration to process online payments and keep transaction statuses aligned with internal order records.",
     solution:
@@ -232,33 +231,22 @@ export const CASE_STUDIES: CaseStudy[] = [
     engagementModel: "Project-Based Development",
   },
   {
-    id: "mlm-system-php",
+    id: "mlm-ewallet-project",
     sector: "Enterprise Operations",
     market: "Malaysia",
-    technology: "PHP",
-    title: "MLM System",
+    technology: "PHP + Node.js",
+    title: "MLM & eWallet Platform",
     challenge:
-      "Multi-level member structures and commission tracking required structured backend logic and reliable data handling across member tiers.",
+      "A single platform required both multi-level member and commission management as well as an integrated digital wallet for balances and transaction tracking.",
     solution:
-      "Supported and enhanced a PHP-based MLM system covering member hierarchy management, commission calculations, and operational reporting.",
+      "Delivered as one project with two core components: a PHP-based MLM system for member hierarchies and commission workflows, alongside a Node.js e-wallet service handling balances, transactions, and API endpoints.",
     outcome:
-      "Maintained dependable day-to-day operation of member and commission workflows.",
-    servicesUsed: ["Backend Development (Node.js & .NET)", "Software Maintenance & Technical Support"],
+      "Maintained dependable operation across both the MLM and e-wallet components within a unified project.",
+    servicesUsed: [
+      "Backend Development (Node.js & .NET)",
+      "API & System Integration",
+      "Software Maintenance & Technical Support",
+    ],
     engagementModel: "Project-Based Development & Maintenance",
-  },
-  {
-    id: "ewallet-nodejs",
-    sector: "Enterprise Operations",
-    market: "Malaysia",
-    technology: "Node.js",
-    title: "E-Wallet System",
-    challenge:
-      "Digital wallet operations required a responsive backend service to record user balances, wallet transactions, and account activity.",
-    solution:
-      "Developed backend services in Node.js to handle e-wallet balance updates, transaction records, and API endpoints for connected applications.",
-    outcome:
-      "Delivered a structured Node.js backend supporting e-wallet transactions and account tracking.",
-    servicesUsed: ["Backend Development (Node.js & .NET)", "API & System Integration"],
-    engagementModel: "Project-Based Development",
   },
 ];

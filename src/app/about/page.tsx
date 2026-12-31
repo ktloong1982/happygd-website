@@ -103,14 +103,6 @@ export default function AboutPage() {
                   </div>
                   <div className="py-3.5">
                     <dt className="text-xs font-medium text-ink-muted uppercase">
-                      Office Address
-                    </dt>
-                    <dd className="mt-1 font-semibold text-ink">
-                      {SITE_INFO.officeAddress}
-                    </dd>
-                  </div>
-                  <div className="py-3.5">
-                    <dt className="text-xs font-medium text-ink-muted uppercase">
                       Target Markets
                     </dt>
                     <dd className="mt-1 font-semibold text-ink">

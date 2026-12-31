@@ -227,28 +227,28 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured Case Studies */}
-      <section aria-labelledby="case-studies-heading" className="border-t border-border bg-surface py-16 sm:py-24">
+      {/* Selected Project Experience */}
+      <section aria-labelledby="project-experience-heading" className="border-t border-border bg-surface py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
-              headingId="case-studies-heading"
-              eyebrow="Case Studies"
+              headingId="project-experience-heading"
+              eyebrow="Selected Project Experience"
               title="Practical Solutions in Action"
-              description="Representative engagement scenarios showing how we help businesses solve integration, automation, and software reliability challenges."
+              description="Representative project experience showing how we support payment integration, campaign & CRM workflows, and MLM & e-wallet platforms."
             />
             <Link
               href="/case-studies"
               className="inline-flex shrink-0 items-center text-sm font-semibold text-brand transition-colors hover:text-brand-hover"
             >
-              View all case studies
+              View project experience
               <span aria-hidden="true" className="ml-1.5">
                 &rarr;
               </span>
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {CASE_STUDIES.map((study) => (
               <CaseStudyCard key={study.id} study={study} compact />
             ))}

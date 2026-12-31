@@ -72,7 +72,7 @@ export function CaseStudyCard({ study, compact = false }: CaseStudyCardProps) {
               href={`/case-studies#${study.id}`}
               className="inline-flex items-center text-sm font-semibold text-ink transition-colors hover:text-brand"
             >
-              Read case study
+              View project details
               <span aria-hidden="true" className="ml-1.5">
                 &rarr;
               </span>

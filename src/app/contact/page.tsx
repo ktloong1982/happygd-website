@@ -74,14 +74,6 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <dt className="text-xs font-semibold tracking-wider text-ink-muted uppercase">
-                      Office Address
-                    </dt>
-                    <dd className="mt-1 font-medium text-ink">
-                      {SITE_INFO.officeAddress}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs font-semibold tracking-wider text-ink-muted uppercase">
                       Target Markets
                     </dt>
                     <dd className="mt-1 font-medium text-ink">

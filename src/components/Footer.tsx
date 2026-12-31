@@ -3,7 +3,7 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { NAV_ITEMS, SITE_INFO } from "@/data/site";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear();
+  const currentYear = 2027;
 
   return (
     <footer className="border-t border-border bg-surface">
@@ -46,7 +46,6 @@ export function Footer() {
             </h2>
             <div className="mt-4 space-y-3 text-sm text-ink-muted">
               <p>{SITE_INFO.companyName}</p>
-              <p>{SITE_INFO.officeAddress}</p>
               <p>
                 <a
                   href={`mailto:${SITE_INFO.email}`}
