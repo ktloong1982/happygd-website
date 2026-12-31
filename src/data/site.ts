@@ -234,14 +234,14 @@ export const CASE_STUDIES: CaseStudy[] = [
     id: "mlm-ewallet-project",
     sector: "Enterprise Operations",
     market: "Malaysia",
-    technology: "PHP + Node.js",
+    technology: "PHP – MLM / Node.js – eWallet",
     title: "MLM & eWallet Platform",
     challenge:
-      "A single platform required both multi-level member and commission management as well as an integrated digital wallet for balances and transaction tracking.",
+      "A single platform required both multi-level member and commission management alongside an integrated eWallet system for user balances and transactions.",
     solution:
-      "Delivered as one project with two core components: a PHP-based MLM system for member hierarchies and commission workflows, alongside a Node.js e-wallet service handling balances, transactions, and API endpoints.",
+      "Delivered both components within one project — PHP: MLM member and commission management; Node.js: eWallet platform handling balances, transaction records, and APIs.",
     outcome:
-      "Maintained dependable operation across both the MLM and e-wallet components within a unified project.",
+      "Unified MLM member and commission workflows (PHP) with the eWallet platform (Node.js) under one cohesive system.",
     servicesUsed: [
       "Backend Development (Node.js & .NET)",
       "API & System Integration",
